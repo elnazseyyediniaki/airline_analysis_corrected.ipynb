@@ -1,0 +1,16 @@
+booking_id,booking_date,flight_date,airline,origin,destination,passengers,ticket_type,base_fare_usd,commission_rate,service_fee_usd,booking_status,payment_method
+B001,2026-01-05,2026-01-20,Qatar Airways,Tehran,Istanbul,2,Economy,250,0.05,20,Confirmed,Credit Card
+B002,2026-01-12,2026-02-10,Turkish Airlines,Tehran,London,1,Business,850,0.06,35,Confirmed,Bank Transfer
+B003,2026-01-20,2026-02-05,Emirates,Dubai,Paris,3,Economy,320,0.05,30,Cancelled,Credit Card
+B004,2026-02-03,2026-03-01,Qatar Airways,Tehran,Dubai,1,Economy,280,0.05,15,Confirmed,Cash
+B005,2026-02-15,2026-03-20,Lufthansa,Istanbul,London,2,Business,900,0.07,40,Confirmed,Credit Card
+B006,2026-02-21,2026-03-10,Turkish Airlines,Tehran,Istanbul,2,Economy,240,0.05,20,Cancelled,Cash
+B007,2026-03-02,2026-03-25,Emirates,Istanbul,London,1,Economy,780,0.06,25,Confirmed,Bank Transfer
+B008,2026-03-11,2026-04-15,Qatar Airways,Tehran,Paris,3,Business,350,0.05,35,Confirmed,Credit Card
+B009,2026-03-19,2026-04-02,Lufthansa,Dubai,Istanbul,1,Economy,300,0.07,15,Confirmed,Cash
+B010,2026-04-04,2026-05-10,Turkish Airlines,Tehran,Dubai,2,Economy,290,0.05,20,Cancelled,Credit Card
+B011,2026-04-13,2026-05-25,Emirates,Istanbul,Paris,2,Business,950,0.06,40,Confirmed,Bank Transfer
+B012,2026-04-22,2026-05-20,Qatar Airways,Tehran,London,1,Economy,820,0.05,25,Confirmed,Credit Card
+B013,2026-05-06,2026-06-01,Lufthansa,Dubai,London,2,Economy,310,0.07,20,Confirmed,Cash
+B014,2026-05-17,2026-06-15,Turkish Airlines,Tehran,Istanbul,3,Economy,260,0.05,30,Cancelled,Credit Card
+B015,2026-05-25,2026-06-20,Emirates,Istanbul,Dubai,1,Business,880,0.06,35,Confirmed,Bank Transfer
